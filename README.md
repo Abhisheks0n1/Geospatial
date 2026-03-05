@@ -38,7 +38,7 @@ Small full-stack web app that displays a base map with 3D extruded bars (columns
 
 ### 1. Clone or create the repository
 ```bash
-git clone <your-repo-url> geospatial-platform
+git clone <https://github.com/Abhisheks0n1/Geospatial> geospatial-platform
 cd geospatial-platform
 ```
 
@@ -137,4 +137,5 @@ npm start
 - Tooltips on bars (show city name + population on hover).
 - Searchable dropdowns (React-Select) + loading skeletons.
 - Unit tests (Jest for resolvers, React Testing Library for UI).
+
 - Dark/light theme toggle + accessibility (ARIA labels, keyboard nav).
